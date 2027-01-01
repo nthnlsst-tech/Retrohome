@@ -1,5 +1,3 @@
-Paste this
- · YML
 name: Build APK
 on: [push, workflow_dispatch]
 jobs:
@@ -139,4 +137,3 @@ jobs:
         with:
           name: retrohome-apk
           path: app/build/outputs/apk/debug/app-debug.apk
- 
